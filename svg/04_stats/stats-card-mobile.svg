@@ -23,7 +23,7 @@
         pointer-events: none;
       }
       .hud-bg {
-        fill: rgba(18, 12, 35, 0.55);
+        fill: rgba(32, 16, 72, 0.55);
         rx: 6px;
       }
       .hud-border {

@@ -145,7 +145,7 @@
       <rect width="408" height="193" class="project-frame" />
 
       <!-- Top Tag & Title -->
-      <text x="16" y="24" class="card-tag">// 01. FEATURED ARCHIVE</text>
+      <text x="16" y="24" class="card-tag">// 03. FEATURED ARCHIVE</text>
       <text x="16" y="44" class="card-title">THINGS_I_LEARNED</text>
 
       <!-- Status Pill -->

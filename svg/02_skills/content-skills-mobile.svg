@@ -1,18 +1,11 @@
-<svg width="100%" height="685" viewBox="0 0 420 685" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="645" viewBox="0 0 420 645" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Progress bar gradient -->
-    <linearGradient id="bar-grad-mob" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#805cf6" />
-      <stop offset="60%" stop-color="#b026ff" />
-      <stop offset="100%" stop-color="#d28cff" />
-    </linearGradient>
-
     <!-- Clip paths for individual panel shine -->
     <clipPath id="panel-clip-top-mob">
-      <rect width="400" height="395" rx="6" />
+      <rect width="400" height="305" rx="6" />
     </clipPath>
     <clipPath id="panel-clip-bot-mob">
-      <rect width="400" height="255" rx="6" />
+      <rect width="400" height="305" rx="6" />
     </clipPath>
 
     <!-- 2D Anime Cel-shaded Shine Gradient -->
@@ -33,7 +26,7 @@
         pointer-events: none;
       }
       .panel-bg {
-        fill: rgba(18, 12, 35, 0.55);
+        fill: rgba(32, 16, 72, 0.55);
         rx: 6px;
       }
       .panel-border {
@@ -50,52 +43,65 @@
         letter-spacing: 0.14em;
         fill: #d28cff;
       }
-      .skill-name {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", sans-serif;
-        font-size: 12px;
+      .group-label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
+        font-size: 8.5px;
         font-weight: 700;
+        letter-spacing: 0.13em;
+        fill: #c084fc;
+      }
+      .core-row-bg {
+        fill: rgba(26, 16, 51, 0.60);
+        stroke: rgba(176, 38, 255, 0.45);
+        stroke-width: 1;
+        rx: 4px;
+      }
+      .core-name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: 0.03em;
         fill: #ffffff;
       }
-      .skill-pill {
-        stroke: #805cf6;
+      .core-desc {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", sans-serif;
+        font-size: 10.5px;
+        fill: #c0caf5;
+        text-anchor: end;
+      }
+      .chip-box {
+        stroke: rgba(176, 38, 255, 0.55);
         stroke-width: 1;
-        fill: rgba(128, 92, 246, 0.2);
+        fill: rgba(26, 16, 51, 0.65);
         rx: 3px;
       }
-      .skill-pill-text {
+      .chip-text {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
-        font-size: 8px;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        fill: #e0d4fc;
+        font-size: 9.5px;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        fill: #f1f5f9;
         text-anchor: middle;
         dominant-baseline: central;
       }
-      .meter-track {
-        fill: rgba(255, 255, 255, 0.08);
-        stroke: rgba(255, 255, 255, 0.15);
-        stroke-width: 0.8;
-        rx: 3px;
-      }
-      .meter-fill {
-        fill: url(#bar-grad-mob);
-        rx: 2.5px;
-        filter: drop-shadow(0 0 2px rgba(176, 38, 255, 0.6));
-      }
-      .skill-sub {
+      .micro-caption {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", sans-serif;
-        font-size: 9.5px;
+        font-size: 9.2px;
         fill: #94a3b8;
+      }
+      .sub-divider {
+        stroke: rgba(255, 255, 255, 0.12);
+        stroke-width: 1;
       }
 
       @keyframes cyber-purple-aurora {
         0%, 100% {
-          filter: drop-shadow(0 0 1px #805cf6) 
+          filter: drop-shadow(0 0 1px #805cf6)
                   drop-shadow(0 0 3px rgba(150, 38, 255, 0.6));
         }
         50% {
-          filter: drop-shadow(0 0 1.5px #ffffff) 
-                  drop-shadow(0 0 4px #6c29e7) 
+          filter: drop-shadow(0 0 1.5px #ffffff)
+                  drop-shadow(0 0 4px #6c29e7)
                   drop-shadow(0 0 5.5px rgba(125, 92, 246, 0.94));
         }
       }
@@ -120,135 +126,154 @@
     ]]></style>
   </defs>
 
-  <!-- ================= TOP PANEL: PROGRAMMING LANGUAGES (7 ITEMS, HEIGHT 395) ================= -->
+  <!-- ================= TOP PANEL: PROGRAMMING LANGUAGES ================= -->
   <g transform="translate(10, 10)">
-    <rect width="400" height="395" class="panel-bg" />
-    <rect width="400" height="395" class="panel-border" />
+    <rect width="400" height="305" class="panel-bg" />
+    <rect width="400" height="305" class="panel-border" />
     <text x="16" y="24" class="panel-title">// 01. PROGRAMMING LANGUAGES</text>
     <line x1="16" y1="34" x2="384" y2="34" stroke="rgba(255,255,255,0.2)" stroke-dasharray="4 3" />
 
-    <!-- Skill 1: C++ -->
-    <g transform="translate(16, 44)">
-      <text x="0" y="11" class="skill-name">C++</text>
-      <text x="32" y="11" class="skill-sub">• Systems &amp; OOP</text>
-      <rect x="270" y="0" width="90" height="15" class="skill-pill" />
-      <text x="315" y="8" class="skill-pill-text">PROFICIENT // 80%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="288" height="6" class="meter-fill" />
+    <!-- Primary / Core Stack -->
+    <text x="16" y="52" class="group-label">PRIMARY // CORE STACK</text>
+
+    <!-- Core 1: Rust -->
+    <g transform="translate(16, 60)">
+      <rect width="368" height="30" class="core-row-bg" />
+      <text x="12" y="19" class="core-name">Rust</text>
+      <text x="356" y="19" class="core-desc">Systems, Cryptography &amp; Tauri</text>
     </g>
 
-    <!-- Skill 2: C -->
-    <g transform="translate(16, 94)">
-      <text x="0" y="11" class="skill-name">C</text>
-      <text x="20" y="11" class="skill-sub">• Logic &amp; Memory</text>
-      <rect x="250" y="0" width="110" height="15" class="skill-pill" />
-      <text x="305" y="8" class="skill-pill-text">INTERMEDIATE // 70%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="252" height="6" class="meter-fill" />
+    <!-- Core 2: TypeScript -->
+    <g transform="translate(16, 96)">
+      <rect width="368" height="30" class="core-row-bg" />
+      <text x="12" y="19" class="core-name">TypeScript</text>
+      <text x="356" y="19" class="core-desc">React 19, Next.js &amp; Typed UI</text>
     </g>
 
-    <!-- Skill 3: Java -->
-    <g transform="translate(16, 144)">
-      <text x="0" y="11" class="skill-name">Java</text>
-      <text x="36" y="11" class="skill-sub">• OOP &amp; Collections</text>
-      <rect x="250" y="0" width="110" height="15" class="skill-pill" />
-      <text x="305" y="8" class="skill-pill-text">INTERMEDIATE // 75%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="270" height="6" class="meter-fill" />
+    <!-- Core 3: Python -->
+    <g transform="translate(16, 132)">
+      <rect width="368" height="30" class="core-row-bg" />
+      <text x="12" y="19" class="core-name">Python</text>
+      <text x="356" y="19" class="core-desc">FastAPI, Hybrid RAG &amp; AI</text>
     </g>
 
-    <!-- Skill 4: Python -->
-    <g transform="translate(16, 194)">
-      <text x="0" y="11" class="skill-name">Python</text>
-      <text x="48" y="11" class="skill-sub">• Scripting &amp; Automation</text>
-      <rect x="250" y="0" width="110" height="15" class="skill-pill" />
-      <text x="305" y="8" class="skill-pill-text">INTERMEDIATE // 75%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="270" height="6" class="meter-fill" />
+    <!-- Core 4: C++ -->
+    <g transform="translate(16, 168)">
+      <rect width="368" height="30" class="core-row-bg" />
+      <text x="12" y="19" class="core-name">C++</text>
+      <text x="356" y="19" class="core-desc">Algorithms, Systems &amp; OOP</text>
     </g>
 
-    <!-- Skill 5: TypeScript -->
-    <g transform="translate(16, 244)">
-      <text x="0" y="11" class="skill-name">TypeScript</text>
-      <text x="75" y="11" class="skill-sub">• Typed Systems</text>
-      <rect x="250" y="0" width="110" height="15" class="skill-pill" />
-      <text x="305" y="8" class="skill-pill-text">INTERMEDIATE // 70%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="252" height="6" class="meter-fill" />
+    <line x1="16" y1="210" x2="384" y2="210" class="sub-divider" />
+
+    <!-- Working Knowledge -->
+    <text x="16" y="228" class="group-label">WORKING KNOWLEDGE</text>
+
+    <g transform="translate(16, 238)">
+      <rect x="0" y="0" width="36" height="25" class="chip-box" />
+      <text x="18" y="12.5" class="chip-text">C</text>
+
+      <rect x="42" y="0" width="54" height="25" class="chip-box" />
+      <text x="69" y="12.5" class="chip-text">Java</text>
+
+      <rect x="102" y="0" width="88" height="25" class="chip-box" />
+      <text x="146" y="12.5" class="chip-text">JavaScript</text>
+
+      <rect x="196" y="0" width="60" height="25" class="chip-box" />
+      <text x="226" y="12.5" class="chip-text">Kotlin</text>
+
+      <rect x="262" y="0" width="106" height="25" class="chip-box" />
+      <text x="315" y="12.5" class="chip-text">Dart / Flutter</text>
     </g>
 
-    <!-- Skill 6: JavaScript -->
-    <g transform="translate(16, 294)">
-      <text x="0" y="11" class="skill-name">JavaScript</text>
-      <text x="68" y="11" class="skill-sub">• Web &amp; DOM</text>
-      <rect x="250" y="0" width="110" height="15" class="skill-pill" />
-      <text x="305" y="8" class="skill-pill-text">INTERMEDIATE // 70%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="252" height="6" class="meter-fill" />
-    </g>
-
-    <!-- Skill 7: Dart / Flutter -->
-    <g transform="translate(16, 344)">
-      <text x="0" y="11" class="skill-name">Dart / Flutter</text>
-      <text x="82" y="11" class="skill-sub">• Mobile Apps</text>
-      <rect x="250" y="0" width="110" height="15" class="skill-pill" />
-      <text x="305" y="8" class="skill-pill-text">INTERMEDIATE // 65%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="234" height="6" class="meter-fill" />
-    </g>
+    <text x="16" y="282" class="micro-caption">Low-level memory · OOP · Android native · Web &amp; Mobile UI</text>
 
     <!-- Shine Overlay -->
     <g clip-path="url(#panel-clip-top-mob)">
-      <rect x="0" y="-30" width="50" height="455" fill="url(#shine-grad-mob)" class="shine-light" />
+      <rect x="0" y="-30" width="50" height="370" fill="url(#shine-grad-mob)" class="shine-light" />
     </g>
   </g>
 
-  <!-- ================= BOTTOM PANEL: TECHNICAL SKILLS & TOOLS (COMPACT HEIGHT 255) ================= -->
-  <g transform="translate(10, 420)">
-    <rect width="400" height="255" class="panel-bg" />
-    <rect width="400" height="255" class="panel-border" />
-    <text x="16" y="24" class="panel-title">// 02. TECHNICAL SKILLS &amp; TOOLS</text>
+  <!-- ================= BOTTOM PANEL: ENGINEERING & TOOLING ================= -->
+  <g transform="translate(10, 330)">
+    <rect width="400" height="305" class="panel-bg" />
+    <rect width="400" height="305" class="panel-border" />
+    <text x="16" y="24" class="panel-title">// 02. ENGINEERING &amp; TOOLING</text>
     <line x1="16" y1="34" x2="384" y2="34" stroke="rgba(255,255,255,0.2)" stroke-dasharray="4 3" />
 
-    <!-- Skill 1: DSA -->
-    <g transform="translate(16, 44)">
-      <text x="0" y="11" class="skill-name">Data Structures &amp; Algorithms</text>
-      <rect x="270" y="0" width="90" height="15" class="skill-pill" />
-      <text x="315" y="8" class="skill-pill-text">PROFICIENT // 80%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="288" height="6" class="meter-fill" />
+    <!-- Group 1: Applied AI & Data -->
+    <text x="16" y="54" class="group-label">APPLIED AI &amp; KNOWLEDGE SYSTEMS</text>
+    <g transform="translate(16, 63)">
+      <rect x="0" y="0" width="88" height="25" class="chip-box" />
+      <text x="44" y="12.5" class="chip-text">Hybrid RAG</text>
+
+      <rect x="94" y="0" width="56" height="25" class="chip-box" />
+      <text x="122" y="12.5" class="chip-text">Neo4j</text>
+
+      <rect x="156" y="0" width="84" height="25" class="chip-box" />
+      <text x="198" y="12.5" class="chip-text">ChromaDB</text>
+
+      <rect x="246" y="0" width="122" height="25" class="chip-box" />
+      <text x="307" y="12.5" class="chip-text">Ollama / Qwen2.5</text>
     </g>
 
-    <!-- Skill 2: Git & GitHub CLI -->
-    <g transform="translate(16, 94)">
-      <text x="0" y="11" class="skill-name">Git &amp; GitHub CLI</text>
-      <rect x="270" y="0" width="90" height="15" class="skill-pill" />
-      <text x="315" y="8" class="skill-pill-text">PROFICIENT // 80%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="288" height="6" class="meter-fill" />
+    <line x1="16" y1="102" x2="384" y2="102" class="sub-divider" />
+
+    <!-- Group 2: Frameworks & Runtime -->
+    <text x="16" y="119" class="group-label">FRAMEWORKS &amp; CROSS-PLATFORM</text>
+    <g transform="translate(16, 128)">
+      <rect x="0" y="0" width="72" height="25" class="chip-box" />
+      <text x="36" y="12.5" class="chip-text">Tauri v2</text>
+
+      <rect x="78" y="0" width="118" height="25" class="chip-box" />
+      <text x="137" y="12.5" class="chip-text">React / Next.js</text>
+
+      <rect x="202" y="0" width="74" height="25" class="chip-box" />
+      <text x="239" y="12.5" class="chip-text">FastAPI</text>
+
+      <rect x="282" y="0" width="86" height="25" class="chip-box" />
+      <text x="325" y="12.5" class="chip-text">SQLite</text>
     </g>
 
-    <!-- Skill 3: AI-Assisted -->
-    <g transform="translate(16, 144)">
-      <text x="0" y="11" class="skill-name">AI-Assisted Engineering</text>
-      <rect x="270" y="0" width="90" height="15" class="skill-pill" />
-      <text x="315" y="8" class="skill-pill-text">ADVANCED // 85%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="306" height="6" class="meter-fill" />
+    <line x1="16" y1="167" x2="384" y2="167" class="sub-divider" />
+
+    <!-- Group 3: Security & Software Testing -->
+    <text x="16" y="184" class="group-label">SECURITY &amp; SOFTWARE TESTING</text>
+    <g transform="translate(16, 193)">
+      <rect x="0" y="0" width="90" height="25" class="chip-box" />
+      <text x="45" y="12.5" class="chip-text">App Security</text>
+
+      <rect x="96" y="0" width="104" height="25" class="chip-box" />
+      <text x="148" y="12.5" class="chip-text">Argon2 / AEAD</text>
+
+      <rect x="206" y="0" width="58" height="25" class="chip-box" />
+      <text x="235" y="12.5" class="chip-text">Pytest</text>
+
+      <rect x="270" y="0" width="98" height="25" class="chip-box" />
+      <text x="319" y="12.5" class="chip-text">Vitest / Cargo</text>
     </g>
 
-    <!-- Skill 4: OOP & Architecture -->
-    <g transform="translate(16, 194)">
-      <text x="0" y="11" class="skill-name">OOP &amp; Software Design</text>
-      <rect x="250" y="0" width="110" height="15" class="skill-pill" />
-      <text x="305" y="8" class="skill-pill-text">INTERMEDIATE // 75%</text>
-      <rect x="0" y="18" width="360" height="6" class="meter-track" />
-      <rect x="0" y="18" width="270" height="6" class="meter-fill" />
+    <line x1="16" y1="232" x2="384" y2="232" class="sub-divider" />
+
+    <!-- Group 4: SE & Workflow -->
+    <text x="16" y="249" class="group-label">SOFTWARE ENGINEERING &amp; WORKFLOW</text>
+    <g transform="translate(16, 258)">
+      <rect x="0" y="0" width="88" height="25" class="chip-box" />
+      <text x="44" y="12.5" class="chip-text">Next-Gen SE</text>
+
+      <rect x="94" y="0" width="80" height="25" class="chip-box" />
+      <text x="134" y="12.5" class="chip-text">DSA &amp; OOP</text>
+
+      <rect x="180" y="0" width="76" height="25" class="chip-box" />
+      <text x="218" y="12.5" class="chip-text">Git &amp; CLI</text>
+
+      <rect x="262" y="0" width="106" height="25" class="chip-box" />
+      <text x="315" y="12.5" class="chip-text">AI-Assisted Dev</text>
     </g>
 
     <!-- Shine Overlay -->
     <g clip-path="url(#panel-clip-bot-mob)">
-      <rect x="0" y="-30" width="50" height="315" fill="url(#shine-grad-mob)" class="shine-light" />
+      <rect x="0" y="-30" width="50" height="370" fill="url(#shine-grad-mob)" class="shine-light" />
     </g>
   </g>
 </svg>

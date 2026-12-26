@@ -1,11 +1,9 @@
-<svg width="100%" height="205" viewBox="0 0 430 205" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" height="116" viewBox="0 0 900 116" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- CLIP PATH TO KEEP SHINE WITHIN CARD BORDER -->
     <clipPath id="card-border-clip-2">
-      <rect width="418" height="193" rx="6" />
+      <rect width="870" height="104" rx="6" />
     </clipPath>
 
-    <!-- 2D ANIME CEL-SHADED SHINE BAND (HOYOVERSE STYLE) -->
     <linearGradient id="shine-sweep-grad-2" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
       <stop offset="2%" stop-color="#ffffff" stop-opacity="0" />
@@ -30,47 +28,41 @@
         animation: cyber-purple-aurora 3s ease-in-out infinite;
       }
       .shine-light {
-        animation: shine-scroll 4.5s cubic-bezier(0.25, 1, 0.4, 1) infinite;
-      }
-      .header-line {
-        stroke: rgba(255, 255, 255, 0.25);
-        stroke-width: 1;
-        stroke-dasharray: 4 3;
+        animation: shine-scroll-wide 4.5s cubic-bezier(0.25, 1, 0.4, 1) infinite;
       }
       .card-tag {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
-        font-size: 10px;
+        font-size: 9.5px;
         font-weight: 700;
-        letter-spacing: 0.18em;
+        letter-spacing: 0.16em;
         fill: #d28cff;
       }
       .card-title {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
-        font-size: 15px;
+        font-size: 15.5px;
         font-weight: 800;
         letter-spacing: 0.12em;
         fill: #ffffff;
       }
+      .sub-desc {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", sans-serif;
+        font-size: 11.5px;
+        fill: #c0caf5;
+      }
       .badge-box {
-        stroke: rgba(176, 38, 255, 0.65);
+        stroke: rgba(176, 38, 255, 0.6);
         stroke-width: 1;
         fill: rgba(26, 16, 51, 0.65);
         rx: 3px;
       }
       .badge-text {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
-        font-size: 11px;
+        font-size: 10px;
         font-weight: 600;
-        letter-spacing: 0.08em;
-        fill: #ffffff;
+        letter-spacing: 0.04em;
+        fill: #f1f5f9;
         text-anchor: middle;
         dominant-baseline: central;
-      }
-      .sub-desc {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", sans-serif;
-        font-size: 11.5px;
-        fill: #c0caf5;
-        opacity: 0.9;
       }
       .status-pill {
         stroke: #805cf6;
@@ -80,7 +72,7 @@
       }
       .status-pill-text {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
-        font-size: 9px;
+        font-size: 8.8px;
         font-weight: 700;
         letter-spacing: 0.12em;
         fill: #e0d4fc;
@@ -90,14 +82,14 @@
       .btn-bar {
         stroke: #b026ff;
         stroke-width: 1;
-        fill: rgba(176, 38, 255, 0.12);
+        fill: rgba(176, 38, 255, 0.14);
         rx: 4px;
       }
       .btn-text {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Inter", monospace, sans-serif;
-        font-size: 10px;
+        font-size: 9.8px;
         font-weight: 700;
-        letter-spacing: 0.14em;
+        letter-spacing: 0.12em;
         fill: #e0d4fc;
         text-anchor: middle;
         dominant-baseline: central;
@@ -105,87 +97,78 @@
 
       @keyframes cyber-purple-aurora {
         0%, 100% {
-          filter: drop-shadow(0 0 1px #805cf6) 
+          filter: drop-shadow(0 0 1px #805cf6)
                   drop-shadow(0 0 3px rgba(150, 38, 255, 0.6));
         }
         50% {
-          filter: drop-shadow(0 0 1.5px #ffffff) 
-                  drop-shadow(0 0 4px #6c29e7) 
+          filter: drop-shadow(0 0 1.5px #ffffff)
+                  drop-shadow(0 0 4px #6c29e7)
                   drop-shadow(0 0 5.5px rgba(125, 92, 246, 0.94));
         }
       }
 
-      /* SHINY SCROLL ANIMATION */
-      @keyframes shine-scroll {
+      @keyframes shine-scroll-wide {
         0% {
-          transform: translateX(-350px) skewX(-20deg);
+          transform: translateX(-180px) skewX(-20deg);
           opacity: 0;
         }
-        10% {
+        8% {
           opacity: 1;
         }
-        35% {
-          transform: translateX(550px) skewX(-20deg);
+        38% {
+          transform: translateX(1020px) skewX(-20deg);
           opacity: 1;
         }
-        40%, 100% {
-          transform: translateX(550px) skewX(-20deg);
+        42%, 100% {
+          transform: translateX(1020px) skewX(-20deg);
           opacity: 0;
         }
       }
     ]]></style>
   </defs>
 
-  <g class="project-card-container">
-    <g transform="translate(6, 6)">
-      <!-- Card Background (Dark translucent, no glow) -->
-      <rect width="418" height="193" class="card-bg" />
+  <g transform="translate(15, 6)">
+    <rect width="870" height="104" class="card-bg" />
+    <rect width="870" height="104" class="project-frame" />
 
-      <!-- Main Card Border Frame (Hollow stroke with neon pulse) -->
-      <rect width="418" height="193" class="project-frame" />
+    <!-- Header Row -->
+    <text x="20" y="24" class="card-tag">// 04. LABS &amp; SYSTEMS</text>
+    <text x="20" y="43" class="card-title">ACADEMIC &amp; PERSONAL LABS</text>
 
-      <!-- Top Tag & Title -->
-      <text x="18" y="24" class="card-tag">// 02. LABS &amp; SYSTEMS</text>
-      <text x="18" y="44" class="card-title">ACADEMIC &amp; PERSONAL LABS</text>
+    <!-- Status Pill -->
+    <rect x="738" y="14" width="112" height="20" class="status-pill" />
+    <text x="794" y="24" class="status-pill-text">CONTINUOUS</text>
 
-      <!-- Status Pill -->
-      <rect x="295" y="16" width="107" height="20" class="status-pill" />
-      <text x="348" y="26" class="status-pill-text">CONTINUOUS BUILD</text>
+    <!-- Description -->
+    <text x="20" y="62" class="sub-desc">Software systems, AI/Data Science notebooks, security &amp; testing exercises, and automation tooling.</text>
 
-      <line x1="18" y1="54" x2="400" y2="54" class="header-line" />
+    <!-- Tech Badges -->
+    <g transform="translate(20, 72)">
+      <rect x="0" y="0" width="48" height="21" class="badge-box" />
+      <text x="24" y="10.5" class="badge-text">C++</text>
 
-      <!-- Tech Badges -->
-      <g transform="translate(18, 64)">
-        <rect x="0" y="0" width="56" height="22" class="badge-box" />
-        <text x="28" y="11" class="badge-text">Java</text>
+      <rect x="56" y="0" width="54" height="21" class="badge-box" />
+      <text x="83" y="10.5" class="badge-text">Java</text>
 
-        <rect x="64" y="0" width="56" height="22" class="badge-box" />
-        <text x="92" y="11" class="badge-text">C++</text>
+      <rect x="118" y="0" width="60" height="21" class="badge-box" />
+      <text x="148" y="10.5" class="badge-text">Python</text>
 
-        <rect x="128" y="0" width="70" height="22" class="badge-box" />
-        <text x="163" y="11" class="badge-text">Python</text>
+      <rect x="186" y="0" width="96" height="21" class="badge-box" />
+      <text x="234" y="10.5" class="badge-text">OOP &amp; Design</text>
 
-        <rect x="206" y="0" width="52" height="22" class="badge-box" />
-        <text x="232" y="11" class="badge-text">OOP</text>
+      <rect x="290" y="0" width="76" height="21" class="badge-box" />
+      <text x="328" y="10.5" class="badge-text">Git &amp; CLI</text>
+    </g>
 
-        <rect x="266" y="0" width="56" height="22" class="badge-box" />
-        <text x="294" y="11" class="badge-text">Git</text>
-      </g>
+    <!-- Action Button -->
+    <g transform="translate(674, 66)">
+      <rect width="176" height="27" class="btn-bar" />
+      <text x="88" y="13.5" class="btn-text">&#x2197; EXPLORE ALL REPOS</text>
+    </g>
 
-      <!-- Description -->
-      <text x="18" y="110" class="sub-desc">Academic software systems, algorithms &amp; automation</text>
-      <text x="18" y="127" class="sub-desc">focused on clean OOP patterns and system architecture.</text>
-
-      <!-- Interactive Action Button Bar -->
-      <g transform="translate(18, 146)">
-        <rect width="382" height="30" class="btn-bar" />
-        <text x="191" y="15" class="btn-text">&#x2197; EXPLORE REPOSITORIES: MinkWungNe</text>
-      </g>
-
-      <!-- SHINY LIGHT EFFECT OVERLAY -->
-      <g clip-path="url(#card-border-clip-2)">
-        <rect x="0" y="-20" width="50" height="235" fill="url(#shine-sweep-grad-2)" class="shine-light" style="pointer-events: none;" />
-      </g>
+    <!-- SHINY LIGHT EFFECT OVERLAY -->
+    <g clip-path="url(#card-border-clip-2)">
+      <rect x="0" y="-20" width="60" height="150" fill="url(#shine-sweep-grad-2)" class="shine-light" style="pointer-events: none;" />
     </g>
   </g>
 </svg>

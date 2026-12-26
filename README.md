@@ -51,8 +51,10 @@ NOTES:
 </p>
 
 <p align="center">
-  <a href="https://github.com/MinkWungNe/Things_I_Learned"><picture><source media="(max-width: 768px)" srcset="./svg/03_projects/card-project-things-i-learned-mobile.svg"><img src="./svg/03_projects/card-project-things-i-learned.svg" width="418" alt="Things_I_Learned Repo" /></picture></a>
-  <a href="https://github.com/MinkWungNe?tab=repositories"><picture><source media="(max-width: 768px)" srcset="./svg/03_projects/card-project-labs-mobile.svg"><img src="./svg/03_projects/card-project-labs.svg" width="418" alt="Academic Labs" /></picture></a>
+  <a href="https://github.com/MinkWungNe/PassVisor"><picture><source media="(max-width: 768px)" srcset="./svg/03_projects/card-project-passvisor-mobile.svg"><img src="./svg/03_projects/card-project-passvisor.svg" width="100%" alt="PassVisor Password Manager" /></picture></a>
+  <a href="https://github.com/MinkWungNe/Traffic-Law-Chatbot"><picture><source media="(max-width: 768px)" srcset="./svg/03_projects/card-project-traffic-law-mobile.svg"><img src="./svg/03_projects/card-project-traffic-law.svg" width="100%" alt="VinaLaw-Traffic AI Assistant" /></picture></a>
+  <a href="https://github.com/MinkWungNe/Things_I_Learned"><picture><source media="(max-width: 768px)" srcset="./svg/03_projects/card-project-things-i-learned-mobile.svg"><img src="./svg/03_projects/card-project-things-i-learned.svg" width="100%" alt="Things_I_Learned Repo" /></picture></a>
+  <a href="https://github.com/MinkWungNe?tab=repositories"><picture><source media="(max-width: 768px)" srcset="./svg/03_projects/card-project-labs-mobile.svg"><img src="./svg/03_projects/card-project-labs.svg" width="100%" alt="Academic Labs" /></picture></a>
 </p>
 
 
@@ -76,5 +78,5 @@ NOTES:
 <!-- FOOTER                                     -->
 <!-- ========================================== -->
 <p align="center">
-  <samp>Crafted with Curiosity by <a href="https://github.com/MinkWungNe">MinkWungNe</a> &bull; Powered by Git &amp; Automation</samp>
+  <samp><a href="https://github.com/MinkWungNe">MinkWungNe</a> &bull; Software Engineering</samp>
 </p>

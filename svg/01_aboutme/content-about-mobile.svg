@@ -74,35 +74,35 @@
 
     <!-- Item 1: Education -->
     <g transform="translate(28, 4)">
-      <text x="0" y="10" class="line-label">🎓 EDUCATION // DHV UNIVERSITY</text>
+      <text x="0" y="10" class="line-label">EDUCATION // DHV UNIVERSITY</text>
       <text x="0" y="27" class="line-text">CS Student at <tspan class="line-highlight">ĐH Hùng Vương TP.HCM (DHV)</tspan></text>
       <text x="0" y="44" class="line-text">(Major: Software Engineering)</text>
     </g>
 
     <!-- Item 2: Interests -->
     <g transform="translate(28, 68)">
-      <text x="0" y="10" class="line-label">💡 INTERESTS // ARCHITECTURE &amp; SYSTEMS</text>
-      <text x="0" y="27" class="line-text">Algorithmic Problem Solving &amp; DSA</text>
-      <text x="0" y="44" class="line-text">Distributed Systems, Architecture &amp; Game Dev</text>
+      <text x="0" y="10" class="line-label">INTERESTS // AI, SECURITY &amp; SYSTEMS</text>
+      <text x="0" y="27" class="line-text">Applied AI (Hybrid RAG &amp; LLMs)</text>
+      <text x="0" y="44" class="line-text">Software Security &amp; Cross-Platform Systems</text>
     </g>
 
     <!-- Item 3: Objective -->
     <g transform="translate(28, 132)">
-      <text x="0" y="10" class="line-label">🚀 OBJECTIVE // ENGINEERING ROLES</text>
+      <text x="0" y="10" class="line-label">OBJECTIVE // ENGINEERING ROLES</text>
       <text x="0" y="27" class="line-text">Seeking <tspan class="line-highlight">Software Engineer / Intern</tspan> roles</text>
       <text x="0" y="44" class="line-text">Building scalable, high-impact systems</text>
     </g>
 
     <!-- Item 4: Foundation -->
     <g transform="translate(28, 196)">
-      <text x="0" y="10" class="line-label">🧠 FOUNDATION // CORE SKILLS</text>
-      <text x="0" y="27" class="line-text">Core fundamentals in <tspan class="line-highlight">DSA</tspan> &amp; Clean Architecture</text>
-      <text x="0" y="44" class="line-text">Modern AI-augmented engineering workflows</text>
+      <text x="0" y="10" class="line-label">FOUNDATION // CORE DISCIPLINES</text>
+      <text x="0" y="27" class="line-text"><tspan class="line-highlight">Software Testing, Security &amp; Next-Gen SE</tspan></text>
+      <text x="0" y="44" class="line-text">DSA, Clean Architecture &amp; Applied AI</text>
     </g>
 
     <!-- Item 5: Philosophy -->
     <g transform="translate(28, 260)">
-      <text x="0" y="10" class="line-label">⚡ PHILOSOPHY // DEV MANTRA</text>
+      <text x="0" y="10" class="line-label">PHILOSOPHY // DEV MANTRA</text>
       <text x="0" y="28" class="line-quote">“Write code that is easy to reason about &amp; scale.”</text>
     </g>
   </g>

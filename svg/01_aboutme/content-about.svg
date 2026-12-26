@@ -81,7 +81,7 @@
     <!-- Line 2: Interests -->
     <g transform="translate(0, 38)">
       <text x="32" y="12" class="line-label"> INTERESTS // </text>
-      <text x="165" y="12" class="line-text">Algorithmic Problem Solving, Distributed Systems, Software Architecture &amp; Game Dev</text>
+      <text x="165" y="12" class="line-text">Applied AI (RAG &amp; LLMs), Software Security, Cross-Platform Systems &amp; Architecture</text>
     </g>
 
     <!-- Line 3: Objective -->
@@ -93,7 +93,7 @@
     <!-- Line 4: Continuous Growth -->
     <g transform="translate(0, 106)">
       <text x="32" y="12" class="line-label"> FOUNDATION // </text>
-      <text x="165" y="12" class="line-text">Cultivating strong core fundamentals in <tspan class="line-highlight">DSA</tspan>, Clean Architecture, and AI-augmented workflows</text>
+      <text x="165" y="12" class="line-text">Trained in <tspan class="line-highlight">Software Testing, Security, Next-Gen SE</tspan>, DSA &amp; Applied AI Systems</text>
     </g>
 
     <!-- Line 5: Philosophy -->
